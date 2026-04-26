@@ -1,0 +1,42 @@
+1. Custom Nama Tamu :
+
+Tambahkan parameter ?to= di URL:
+
+website.com/?to=Budi Santoso
+website.com/?to=Maou
+website.com/?to=Keluarga+Besar+Ahmad
+
+2. Ganti Data Mempelai & Acara
+
+Edit langsung di index.html:
+
+Nama mempelai di section cover dan hero
+Tanggal & lokasi di section event
+Foto di section gallery (ganti placeholder dengan <img>)
+Nomor rekening di section gift
+
+3. Ganti Tanggal Countdown
+
+Di script.js, cari baris:
+
+const weddingDate = new Date("2025-03-15T08:00:00").getTime();
+
+4. Ganti Musik
+
+Di index.html, ganti src pada tag <audio>:
+
+<source src="lagu-anda.mp3" type="audio/mpeg" />
+
+5. Ganti Background
+
+Edit URL gambar di style.css pada class:
+
+.cover-bg → background cover/landing
+.hero-bg → background hero section
+.event-bg → background event section
+
+6. Ganti Warna
+
+--gold: #c9a96e; /* Warna emas utama */
+--gold-light: #d4b87a; /* Emas terang */
+--gold-dark: #a8894f; /* Emas gelap */

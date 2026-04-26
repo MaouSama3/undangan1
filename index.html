@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding — Rizky & Aulia</title>
+
+  <!-- ==================== FONTS ==================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ==================== ICONS ==================== -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <!-- ==================== STYLES ==================== -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ==================== LOADING SCREEN ==================== -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-content">
+      <div class="loader-monogram">R & A</div>
+      <div class="loader-line"></div>
+      <p class="loader-text">Loading Invitation...</p>
+    </div>
+  </div>
+
+  <!-- ==================== COVER / OPENING ==================== -->
+  <section id="cover" class="cover-section">
+    <div class="cover-bg"></div>
+    <div class="cover-overlay"></div>
+    <div class="cover-content">
+      <p class="cover-subtitle">The Wedding Of</p>
+      <h1 class="cover-names">
+        <span class="name-line">Rizky</span>
+        <span class="name-amp">&</span>
+        <span class="name-line">Aulia</span>
+      </h1>
+      <div class="cover-divider">
+        <span class="divider-line"></span>
+        <span class="divider-diamond"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- Nama Tamu dari URL Parameter -->
+      <div class="guest-box">
+        <p class="guest-label">Kepada Yth.</p>
+        <p class="guest-name" id="guestName">Tamu Undangan</p>
+        <p class="guest-sub">di Tempat</p>
+      </div>
+
+      <button id="openBtn" class="btn-open" aria-label="Buka Undangan">
+        <i class="fa-solid fa-envelope-open"></i>
+        <span>Buka Undangan</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN INVITATION CONTENT ==================== -->
+  <main id="mainContent" class="main-content">
+    <!-- ===== NAVIGATION ===== -->
+    <nav id="navbar" class="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">R <span>&</span> A</a>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="navMenu" class="nav-menu">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#couple" class="nav-link">Couple</a></li>
+          <li><a href="#event" class="nav-link">Event</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#rsvp" class="nav-link">RSVP</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content fade-up">
+        <p class="hero-subtitle">We Are Getting Married</p>
+        <h1 class="hero-names">
+          <span class="h-name">Rizky</span>
+          <span class="h-amp">&amp;</span>
+          <span class="h-name">Aulia</span>
+        </h1>
+        <div class="hero-divider">
+          <span></span><i class="fa-solid fa-heart"></i><span></span>
+        </div>
+        <p class="hero-date">Sabtu, 15 Maret 2025</p>
+
+        <!-- Countdown Timer -->
+        <div class="countdown-wrapper">
+          <div class="countdown-card">
+            <span class="cd-number" id="cdDays">00</span>
+            <span class="cd-label">Hari</span>
+          </div>
+          <div class="countdown-card">
+            <span class="cd-number" id="cdHours">00</span>
+            <span class="cd-label">Jam</span>
+          </div>
+          <div class="countdown-card">
+            <span class="cd-number" id="cdMinutes">00</span>
+            <span class="cd-label">Menit</span>
+          </div>
+          <div class="countdown-card">
+            <span class="cd-number" id="cdSeconds">00</span>
+            <span class="cd-label">Detik</span>
+          </div>
+        </div>
+      </div>
+      <a href="#couple" class="scroll-indicator" aria-label="Scroll down">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ===== BISMILLAH / QUOTE ===== -->
+    <section class="quote-section fade-up">
+      <div class="container">
+        <div class="bismillah">
+          <span class="bismillah-ar">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</span>
+          <p class="bismillah-text">Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang</p>
+        </div>
+        <div class="quran-verse">
+          <i class="fa-solid fa-quote-left quote-icon"></i>
+          <p class="verse-text">
+            "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan
+            untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan
+            Dia menjadikan di antaramu rasa kasih dan sayang."
+          </p>
+          <p class="verse-ref">— QS. Ar-Rum: 21</p>
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COUPLE SECTION ===== -->
+    <section id="couple" class="couple-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-label">Mempelai</span>
+          <h2 class="section-title">The Happy Couple</h2>
+          <div class="title-ornament">
+            <span></span><i class="fa-solid fa-ring"></i><span></span>
+          </div>
+        </div>
+
+        <div class="couple-grid">
+          <!-- Groom -->
+          <div class="couple-card fade-left">
+            <div class="couple-image-wrapper">
+              <div class="couple-image groom-img">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+            </div>
+            <h3 class="couple-name">Rizky Pratama Putra</h3>
+            <p class="couple-parent">
+              Putra pertama dari<br />
+              <span>Bapak Hendra Pratama</span> & <span>Ibu Sari Dewi</span>
+            </p>
+            <a href="#" class="couple-social" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+              @rizkypratama
+            </a>
+          </div>
+
+          <div class="couple-connector fade-up">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+
+          <!-- Bride -->
+          <div class="couple-card fade-right">
+            <div class="couple-image-wrapper">
+              <div class="couple-image bride-img">
+                <i class="fa-solid fa-user"></i>
+              </div>
+            </div>
+            <h3 class="couple-name">Aulia Rahmani Sari</h3>
+            <p class="couple-parent">
+              Putri kedua dari<br />
+              <span>Bapak Ahmad Rahman</span> & <span>Ibu Fitri Handayani</span>
+            </p>
+            <a href="#" class="couple-social" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+              @auliarahmani
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EVENT SECTION ===== -->
+    <section id="event" class="event-section">
+      <div class="event-bg"></div>
+      <div class="event-overlay"></div>
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-label light">Acara Pernikahan</span>
+          <h2 class="section-title light">Wedding Events</h2>
+          <div class="title-ornament light">
+            <span></span><i class="fa-solid fa-star"></i><span></span>
+          </div>
+        </div>
+
+        <div class="event-grid">
+          <!-- Akad Nikah -->
+          <div class="event-card fade-left">
+            <div class="event-icon">
+              <i class="fa-solid fa-quran"></i>
+            </div>
+            <h3 class="event-name">Akad Nikah</h3>
+            <div class="event-divider"></div>
+            <div class="event-detail">
+              <p><i class="fa-regular fa-calendar"></i> Sabtu, 15 Maret 2025</p>
+              <p><i class="fa-regular fa-clock"></i> 08.00 — 10.00 WIB</p>
+              <p>
+                <i class="fa-solid fa-location-dot"></i> Masjid Agung Al-Barkah,
+                Bekasi
+              </p>
+            </div>
+            <a
+              href="https://maps.google.com"
+              target="_blank"
+              class="btn-map"
+              rel="noopener"
+            >
+              <i class="fa-solid fa-map-location-dot"></i>
+              Lihat Peta
+            </a>
+          </div>
+
+          <!-- Resepsi -->
+          <div class="event-card fade-right">
+            <div class="event-icon">
+              <i class="fa-solid fa-champagne-glasses"></i>
+            </div>
+            <h3 class="event-name">Resepsi Pernikahan</h3>
+            <div class="event-divider"></div>
+            <div class="event-detail">
+              <p><i class="fa-regular fa-calendar"></i> Sabtu, 15 Maret 2025</p>
+              <p><i class="fa-regular fa-clock"></i> 11.00 — 14.00 WIB</p>
+              <p>
+                <i class="fa-solid fa-location-dot"></i> Grand Ballroom Hotel
+                Mulia, Jakarta
+              </p>
+            </div>
+            <a
+              href="https://maps.google.com"
+              target="_blank"
+              class="btn-map"
+              rel="noopener"
+            >
+              <i class="fa-solid fa-map-location-dot"></i>
+              Lihat Peta
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-label">Momen Indah</span>
+          <h2 class="section-title">Our Gallery</h2>
+          <div class="title-ornament">
+            <span></span><i class="fa-solid fa-camera"></i><span></span>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-large fade-up">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+              <i class="fa-solid fa-image"></i>
+              <span>Foto 1</span>
+            </div>
+          </div>
+          <div class="gallery-item fade-up" style="transition-delay: 0.1s;">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0f3460, #533483);">
+              <i class="fa-solid fa-image"></i>
+              <span>Foto 2</span>
+            </div>
+          </div>
+          <div class="gallery-item fade-up" style="transition-delay: 0.2s;">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2c3e50, #3498db);">
+              <i class="fa-solid fa-image"></i>
+              <span>Foto 3</span>
+            </div>
+          </div>
+          <div class="gallery-item fade-up" style="transition-delay: 0.3s;">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a1a2e, #e94560);">
+              <i class="fa-solid fa-image"></i>
+              <span>Foto 4</span>
+            </div>
+          </div>
+          <div class="gallery-item gallery-large fade-up" style="transition-delay: 0.4s;">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #533483, #0f3460);">
+              <i class="fa-solid fa-image"></i>
+              <span>Foto 5</span>
+            </div>
+          </div>
+          <div class="gallery-item fade-up" style="transition-delay: 0.5s;">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #16213e, #1a1a2e);">
+              <i class="fa-solid fa-image"></i>
+              <span>Foto 6</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="gallery-note fade-up">
+          <i class="fa-solid fa-info-circle"></i>
+          Ganti placeholder dengan foto asli di file HTML
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== RSVP & BUKU TAMU ===== -->
+    <section id="rsvp" class="rsvp-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-label light">Konfirmasi Kehadiran</span>
+          <h2 class="section-title light">RSVP</h2>
+          <div class="title-ornament light">
+            <span></span><i class="fa-solid fa-envelope"></i><span></span>
+          </div>
+          <p class="section-desc light">
+            Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i
+            berkenan hadir memberikan doa restu.
+          </p>
+        </div>
+
+        <div class="rsvp-wrapper">
+          <!-- Form RSVP -->
+          <div class="rsvp-form-card fade-left">
+            <h3 class="form-title">
+              <i class="fa-solid fa-pen-to-square"></i>
+              Isi RSVP
+            </h3>
+            <form id="rsvpForm" class="rsvp-form" novalidate>
+              <div class="form-group">
+                <label for="rsvpName" class="form-label">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="rsvpName"
+                  class="form-input"
+                  placeholder="Masukkan nama Anda"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="rsvpGuests" class="form-label">Jumlah Tamu</label>
+                <select id="rsvpGuests" class="form-input" required>
+                  <option value="">Pilih jumlah tamu</option>
+                  <option value="1">1 Orang</option>
+                  <option value="2">2 Orang</option>
+                  <option value="3">3 Orang</option>
+                  <option value="4">4 Orang</option>
+                  <option value="5">5 Orang</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="rsvpStatus" class="form-label">Kehadiran</label>
+                <select id="rsvpStatus" class="form-input" required>
+                  <option value="">Pilih kehadiran</option>
+                  <option value="Hadir">✅ Hadir</option>
+                  <option value="Tidak Hadir">❌ Tidak Hadir</option>
+                  <option value="Masih Ragu">🤔 Masih Ragu</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="rsvpMessage" class="form-label">Ucapan & Doa</label>
+                <textarea
+                  id="rsvpMessage"
+                  class="form-input form-textarea"
+                  placeholder="Tuliskan ucapan dan doa untuk kedua mempelai..."
+                  rows="4"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-submit">
+                <i class="fa-solid fa-paper-plane"></i>
+                Kirim RSVP
+              </button>
+            </form>
+          </div>
+
+          <!-- Buku Tamu -->
+          <div class="guestbook-card fade-right">
+            <h3 class="form-title">
+              <i class="fa-solid fa-book-open"></i>
+              Buku Tamu
+            </h3>
+            <div class="guestbook-stats" id="guestStats">
+              <div class="stat-item">
+                <span class="stat-number" id="statTotal">0</span>
+                <span class="stat-label">Total Tamu</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="statHadir">0</span>
+                <span class="stat-label">Hadir</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" id="statTidak">0</span>
+                <span class="stat-label">Tidak Hadir</span>
+              </div>
+            </div>
+            <div id="guestList" class="guest-list">
+              <!-- Data tamu akan ditampilkan di sini oleh JavaScript -->
+              <p class="guest-empty">
+                <i class="fa-regular fa-comment-dots"></i>
+                Belum ada ucapan. Jadilah yang pertama!
+              </p>
+            </div>
+            <button id="clearBtn" class="btn-clear" title="Hapus semua data">
+              <i class="fa-solid fa-trash-can"></i>
+              Reset Data
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GIFT / AMPLOP DIGITAL ===== -->
+    <section class="gift-section fade-up">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Wedding Gift</span>
+          <h2 class="section-title">Amplop Digital</h2>
+          <div class="title-ornament">
+            <span></span><i class="fa-solid fa-gift"></i><span></span>
+          </div>
+          <p class="section-desc">
+            Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika Anda
+            ingin memberikan tanda kasih, kami menyediakan amplop digital berikut:
+          </p>
+        </div>
+
+        <div class="gift-grid">
+          <div class="gift-card">
+            <div class="gift-bank">
+              <i class="fa-solid fa-building-columns"></i>
+              <span>BCA</span>
+            </div>
+            <p class="gift-number" data-copy="1234567890">1234567890</p>
+            <p class="gift-name">a.n. Rizky Pratama Putra</p>
+            <button class="btn-copy" data-target="1234567890">
+              <i class="fa-regular fa-copy"></i>
+              <span>Salin No. Rekening</span>
+            </button>
+          </div>
+          <div class="gift-card">
+            <div class="gift-bank">
+              <i class="fa-solid fa-building-columns"></i>
+              <span>Mandiri</span>
+            </div>
+            <p class="gift-number" data-copy="0987654321">0987654321</p>
+            <p class="gift-name">a.n. Aulia Rahmani Sari</p>
+            <button class="btn-copy" data-target="0987654321">
+              <i class="fa-regular fa-copy"></i>
+              <span>Salin No. Rekening</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-content">
+        <h2 class="footer-names">Rizky <span>&</span> Aulia</h2>
+        <p class="footer-date">15 . 03 . 2025</p>
+        <p class="footer-thanks">
+          Terima kasih atas doa dan restu yang telah diberikan.<br />
+          Kami yang berbahagia.
+        </p>
+        <div class="footer-divider">
+          <span></span><i class="fa-solid fa-heart"></i><span></span>
+        </div>
+        <p class="footer-credit">
+          Made with <i class="fa-solid fa-heart" style="color: var(--gold);"></i>
+          &copy; 2025
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== MUSIC CONTROL ==================== -->
+  <div id="musicControl" class="music-control" style="display: none;">
+    <button id="musicBtn" class="btn-music" aria-label="Play/Pause music">
+      <i class="fa-solid fa-music" id="musicIcon"></i>
+      <div class="music-ring"></div>
+    </button>
+  </div>
+
+  <!-- ==================== AUDIO (ganti src dengan file musik Anda) ==================== -->
+  <!-- Gunakan link audio online atau file lokal -->
+  <audio id="bgMusic" loop preload="auto">
+    <source
+      src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+      type="audio/mpeg"
+    />
+  </audio>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="toast">
+    <i class="fa-solid fa-check-circle"></i>
+    <span id="toastMsg">Berhasil!</span>
+  </div>
+
+  <!-- ==================== SCRIPT ==================== -->
+  <script src="script.js"></script>
+</body>
+</html>
